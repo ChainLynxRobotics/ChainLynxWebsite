@@ -1,6 +1,6 @@
 # <center>2025-2026</center>
 
-The REBUILT<sup>SM</sup>(Presented by Haas), season came with new resolve for us. From improving our team climate and mentor relation, to adding more focus areas to the team, this season has been one of our most memorable yet!
+The REBUILT<sup>TM</sup>(Presented by Haas), season came with new resolve for us. From improving our team climate and mentor relation, to adding more focus areas to the team, this season has been one of our most memorable yet!
 
 During our first event, in [Bonney Lake](https://www.thebluealliance.com/event/2026wabon), we performed relatively well, with qualifier scores eventually leaving us in 10<sup>th</sup> place, captaining Alliance 6, and being eliminated in the Second Round.
 
